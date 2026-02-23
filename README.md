@@ -1,5 +1,5 @@
 #### 🧑🏻‍💻 About me
-Passionate about building interactive web apps with React/Next/Nest stack
+Passionate about creating interactive web applications
 
 ---
 
