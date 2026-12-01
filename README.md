@@ -6,18 +6,33 @@ I’m also developing my skills in system design. In personal projects, I build 
 
 **CORE STACK**
 
-| | |
-|---|---|
-| **Frontend** | HTML · CSS · SCSS · JavaScript · TypeScript · Vue · React · Next.js · Zustand · TanStack Query |
-| **Architecture** | Clean Architecture · FSD · Dependency Injection |
-| **Tools** | Git · Vite · Webpack · Orval · OpenAPI · Docker |
-| **Mobile** | React Native |
+<table>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td>HTML · CSS · SCSS · JavaScript · TypeScript · Vue · React · Next.js · Zustand · TanStack Query</td>
+  </tr>
+  <tr>
+    <td><b>Architecture</b></td>
+    <td>Clean Architecture · FSD · Dependency Injection</td>
+  </tr>
+  <tr>
+    <td><b>Tools</b></td>
+    <td>Git · Vite · Webpack · Orval · OpenAPI · Docker</td>
+  </tr>
+  <tr>
+    <td><b>Mobile</b></td>
+    <td>React Native</td>
+  </tr>
+</table>
 
 **ADDITIONAL STACK**
 
-| | |
-|---|---|
-| **Backend & Data** | Node.js · NestJS · Express · Fastify · PostgreSQL · Redis · Kafka |
+<table>
+  <tr>
+    <td><b>Backend &amp; Data</b></td>
+    <td>Node.js · NestJS · Express · Fastify · PostgreSQL · Redis · Kafka</td>
+  </tr>
+</table>
 
 ---
 
